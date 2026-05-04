@@ -1,3 +1,4 @@
+This is a typo fix update for assignment.
 # Simple Interest Calculator
 
 This project contains a simple interest calculator script.
